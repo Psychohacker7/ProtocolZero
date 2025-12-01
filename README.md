@@ -1,5 +1,5 @@
 ---
-title: TrialAURA (Fixed)
+title: ProtocolZero (Fixed)
 emoji: 🔬
 colorFrom: green
 colorTo: blue
@@ -10,11 +10,11 @@ pinned: false
 license: mit
 ---
 
-# TrialAURA 🔬
+# ProtocolZero 🔬
 
 **Autonomous Trial Safety & Feasibility Agent for Clinical Trials**
 
-Built for the MCP 1st Birthday Hackathon, TrialAURA uses three Model Context Protocol (MCP) servers to provide comprehensive clinical trial safety analysis.
+Built for the MCP 1st Birthday Hackathon, ProtocolZero uses three Model Context Protocol (MCP) servers to provide comprehensive clinical trial safety analysis.
 
 ## Features
 
