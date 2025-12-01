@@ -1,19 +1,3 @@
-# Core dependencies
+# Minimal requirements for HF Spaces demo
 gradio==4.44.0
 huggingface-hub==0.24.0
-pydantic>=2.0.0,<3.0.0
-mcp>=0.9.0
-
-# Google Gemini (direct, no llama-index)
-google-generativeai>=0.3.0
-
-# Patient simulation
-faker>=20.0.0
-pandas>=2.0.0
-numpy>=1.24.0,<2.0.0
-
-# PDF parsing
-pypdf2>=3.0.0
-
-# Utils
-python-dotenv>=1.0.0
