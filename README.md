@@ -27,9 +27,11 @@ Built for the MCP 1st Birthday Hackathon, TrialAURA uses three Model Context Pro
 ## Architecture
 
 Three MCP servers working together:
-1. **Protocol RAG MCP** - Document parsing and criteria extraction
-2. **Patient Sim MCP** - Synthetic cohort generation
-3. **Safety Ops MCP** - Workflow orchestration and monitoring
+1. **Protocol RAG MCP** - Document parsing and criteria extraction (LlamaIndex + Gemini)
+2. **Patient Sim MCP** - Synthetic cohort generation (Faker + optional Modal for serverless scaling)
+3. **Safety Ops MCP** - Workflow orchestration and monitoring (Blaxel)
+
+Scaled with Modal for serverless patient generation at scale
 
 ## Safety Notice
 
@@ -37,4 +39,4 @@ Three MCP servers working together:
 
 ---
 
-**Built with**: Gemini API · LlamaIndex · Gradio · MCP
+**Built with**: Gemini API · LlamaIndex · Gradio · MCP · Modal (optional)
