@@ -1,3 +1,12 @@
-# Minimal requirements for HF Spaces demo
+# Core - compatible with HF Spaces base image
 gradio==4.44.0
 huggingface-hub==0.24.0
+
+# Google Gemini
+google-generativeai>=0.3.0
+
+# Patient simulation
+faker>=20.0.0
+
+# Utils
+python-dotenv>=1.0.0
