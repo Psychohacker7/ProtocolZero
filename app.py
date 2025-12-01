@@ -12,4 +12,4 @@ sys.path.append(str(Path(__file__).parent / "backend"))
 from backend.gradio_app import app
 
 if __name__ == "__main__":
-    app.launch()
+    app.launch(server_name="0.0.0.0", server_port=7860)
