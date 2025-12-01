@@ -279,8 +279,7 @@ with app:
             gr.Markdown("### Artifacts")
             
             artifact_viewer = gr.JSON(
-                label="Current Artifact",
-                value={}
+                label="Current Artifact"
             )
     
     # Event handler
