@@ -1,8 +1,8 @@
 ---
-title: TrialAURA
+title: TrialAURA (Fixed)
 emoji: 🔬
-colorFrom: red
-colorTo: pink
+colorFrom: green
+colorTo: blue
 sdk: gradio
 sdk_version: 4.44.0
 app_file: app.py
