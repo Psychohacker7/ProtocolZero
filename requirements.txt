@@ -13,7 +13,7 @@ pandas>=2.0.0,<3.0.0
 numpy>=1.24.0,<2.0.0
 
 # Protocol RAG - LlamaIndex with Google GenAI
-llama-index-core>=0.10.0,<0.12.0
+llama-index-core>=0.13.0
 llama-index-llms-google-genai
 llama-index-embeddings-google-genai
 google-generativeai>=0.3.0
