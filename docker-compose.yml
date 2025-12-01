@@ -1,0 +1,56 @@
+version: '3.8'
+
+services:
+  # Gradio Application (Backend + UI)
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "${APP_PORT:-7860}:7860"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - BL_WORKSPACE=${BL_WORKSPACE}
+      - BL_API_KEY=${BL_API_KEY}
+      - MODAL_TOKEN=${MODAL_TOKEN}
+      - LLAMA_CLOUD_API_KEY=${LLAMA_CLOUD_API_KEY}
+    volumes:
+      - ./examples:/app/examples:ro
+      - ./data:/app/data
+    depends_on:
+      - chromadb
+    command: python backend/gradio_app.py
+
+  # ChromaDB Vector Store
+  chromadb:
+    image: chromadb/chroma:latest
+    ports:
+      - "8000:8000"
+    volumes:
+      - chroma_data:/chroma/chroma
+
+  # MCP Servers (optional standalone mode)
+  # Uncomment to run servers independently
+  
+  # protocol-rag:
+  #   build:
+  #     context: ./mcp-servers/protocol_rag
+  #   environment:
+  #     - GEMINI_API_KEY=${GEMINI_API_KEY}
+  #   command: python server.py
+  
+  # patient-sim:
+  #   build:
+  #     context: ./mcp-servers/patient_sim
+  #   command: python server.py
+  
+  # safety-ops:
+  #   build:
+  #     context: ./mcp-servers/safety_ops
+  #   environment:
+  #     - BL_WORKSPACE=${BL_WORKSPACE}
+  #     - BL_API_KEY=${BL_API_KEY}
+  #   command: python server.py
+
+volumes:
+  chroma_data:
